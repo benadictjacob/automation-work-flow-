@@ -59,3 +59,6 @@ Actionable Insights: Extracted data enables quicker decisions and better resourc
 Scalable System: Adapt to increasing email volumes without additional human resources.
 
 Data Privacy: With self-hosting options, organizations maintain full control over sensitive customer data.
+example wrokflow :__________________________________________________________________________________
+<img width="1506" height="702" alt="image" src="https://github.com/user-attachments/assets/b548588d-7688-45cf-9188-1e5012a1a8f0" />
+
